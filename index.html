@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Avaliação de Imóvel</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem; }
+    div { margin-bottom: 1rem; }
+    fieldset { margin-bottom: 1rem; }
+    button { padding: 0.5rem 1rem; font-size: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Avaliação de Imóvel</h1>
+  <form action="https://formsubmit.co/SEU_EMAIL@EXEMPLO.COM" method="POST">
+    <div>
+      <label>Área Útil (m²)<br><input type="number" name="area_util" placeholder="Insira a área" required></label>
+    </div>
+    <div>
+      <label>Área Bruta (m²)<br><input type="number" name="area_bruta" placeholder="Insira a área" required></label>
+    </div>
+    <div>
+      <label>Área do Terreno (m²)<br><input type="number" name="area_terreno" placeholder="Insira a área" required></label>
+    </div>
+    <div>
+      <label>Quartos/Divisões<br>
+        <select name="quartos">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4+</option>
+        </select>
+      </label>
+    </div>
+    <div>
+      <label>Casas de banho<br>
+        <select name="casas_banho">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4+</option>
+        </select>
+      </label>
+    </div>
+    <div>
+      <label>Condição<br>
+        <select name="condicao">
+          <option value="Qualquer">Qualquer</option>
+          <option value="Usado">Usado</option>
+          <option value="Para remodelar">Para remodelar</option>
+          <option value="Muito bom">Muito bom</option>
+          <option value="Novo">Novo</option>
+        </select>
+      </label>
+    </div>
+    <div>
+      <label>Certificado Energético<br>
+        <select name="certificado">
+          <option value="A+">A+</option>
+          <option value="A">A</option>
+          <option value="B">B</option>
+          <option value="B-">B−</option>
+          <option value="C">C</option>
+          <option value="D">D</option>
+          <option value="E">E</option>
+          <option value="F">F</option>
+          <option value="G">G</option>
+        </select>
+      </label>
+    </div>
+    <fieldset>
+      <legend>Características</legend>
+      <label><input type="checkbox" name="caracteristicas" value="Varanda"> Varanda</label><br>
+      <label><input type="checkbox" name="caracteristicas" value="Elevador"> Elevador</label><br>
+      <label><input type="checkbox" name="caracteristicas" value="Garagem"> Garagem</label><br>
+      <label><input type="checkbox" name="caracteristicas" value="Jardim"> Jardim</label><br>
+      <label><input type="checkbox" name="caracteristicas" value="Estacionamento"> Estacionamento</label><br>
+      <label><input type="checkbox" name="caracteristicas" value="Arrecadação"> Arrecadação</label><br>
+      <label><input type="checkbox" name="caracteristicas" value="Piscina"> Piscina</label><br>
+      <label><input type="checkbox" name="caracteristicas" value="Terraço"> Terraço</label><br>
+      <label><input type="checkbox" name="caracteristicas" value="Licença turística"> Licença turística</label><br>
+      <label><input type="checkbox" name="caracteristicas" value="Mobilado"> Mobilado</label>
+    </fieldset>
+    <button type="submit">Enviar Avaliação</button>
+  </form>
+</body>
+</html>
